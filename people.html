@@ -295,6 +295,8 @@
 
 
     .person-card {
+      min-width: 0;
+      overflow: hidden;
       padding: 22px 18px;
 
       border:
@@ -339,22 +341,16 @@
     }
 
     .person-image {
+  display: block;
   width: 100%;
-  aspect-ratio: 3 / 4;
   height: auto;
-
+  aspect-ratio: 3 / 4;
   object-fit: contain;
-
   border-radius: 14px;
-
   margin-bottom: 15px;
-
-  border:
-    1px solid rgba(118, 136, 195, 0.25);
-
-  box-shadow:
-    0 8px 25px
-    rgba(0, 0, 0, 0.25);
+  border: 1px solid rgba(118, 136, 195, 0.25);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+  background: rgba(8, 12, 24, 0.5);
 }
 
     .person-card .pangu-image,
@@ -1098,7 +1094,7 @@
 
       <!-- 陰陽老祖 -->
       <article class="person-card" data-category="混沌神魔" data-name="陰陽老祖">
-        <div class="person-icon">📜</div>
+        <img class="person-image portrait-image" src="images/people/陰陽老祖.png" alt="陰陽老祖立繪" loading="lazy" decoding="async">
         <h2>陰陽老祖</h2>
         <div class="person-title">陰陽之道的代表人物</div>
         <span class="tag">🟣 洪荒流設定</span>
@@ -1120,7 +1116,7 @@
 
       <!-- 乾坤老祖 -->
       <article class="person-card" data-category="混沌神魔" data-name="乾坤老祖">
-        <div class="person-icon">📜</div>
+        <img class="person-image portrait-image" src="images/people/乾坤老祖.png" alt="乾坤老祖立繪" loading="lazy" decoding="async">
         <h2>乾坤老祖</h2>
         <div class="person-title">乾坤之道的代表人物</div>
         <span class="tag">🟣 洪荒流設定</span>
@@ -1142,7 +1138,7 @@
 
       <!-- 帝江 -->
       <article class="person-card" data-category="巫族" data-name="帝江">
-        <div class="person-icon">📜</div>
+        <img class="person-image portrait-image" src="images/people/帝江.png" alt="帝江立繪" loading="lazy" decoding="async">
         <h2>帝江</h2>
         <div class="person-title">十二祖巫之一</div>
         <span class="tag">🔵 神話意象／🟣 洪荒流設定</span>
@@ -1164,7 +1160,7 @@
 
       <!-- 燭九陰 -->
       <article class="person-card" data-category="巫族" data-name="燭九陰 燭陰">
-        <div class="person-icon">📜</div>
+        <img class="person-image portrait-image" src="images/people/燭九陰.png" alt="燭九陰立繪" loading="lazy" decoding="async">
         <h2>燭九陰</h2>
         <div class="person-title">時間與晝夜意象</div>
         <span class="tag">🔵 神話意象／🟣 洪荒流設定</span>
@@ -1186,7 +1182,7 @@
 
       <!-- 共工 -->
       <article class="person-card" data-category="巫族" data-name="共工">
-        <div class="person-icon">📜</div>
+        <img class="person-image portrait-image" src="images/people/共工.png" alt="共工立繪" loading="lazy" decoding="async">
         <h2>共工</h2>
         <div class="person-title">水神形象與祖巫角色</div>
         <span class="tag">🔵 神話／🟣 洪荒流設定</span>
@@ -1208,7 +1204,7 @@
 
       <!-- 祝融 -->
       <article class="person-card" data-category="巫族" data-name="祝融">
-        <div class="person-icon">📜</div>
+        <img class="person-image portrait-image" src="images/people/祝融.png" alt="祝融立繪" loading="lazy" decoding="async">
         <h2>祝融</h2>
         <div class="person-title">火神形象與祖巫角色</div>
         <span class="tag">🔵 神話／🟣 洪荒流設定</span>
@@ -1230,7 +1226,7 @@
 
       <!-- 后土 -->
       <article class="person-card" data-category="巫族" data-name="后土 后土娘娘">
-        <div class="person-icon">📜</div>
+        <img class="person-image portrait-image" src="images/people/后土.png" alt="后土立繪" loading="lazy" decoding="async">
         <h2>后土</h2>
         <div class="person-title">大地與幽冥相關神格</div>
         <span class="tag">🔵 傳統信仰／🟣 洪荒流設定</span>
@@ -1252,7 +1248,7 @@
 
       <!-- 刑天 -->
       <article class="person-card" data-category="巫族" data-name="刑天">
-        <div class="person-icon">📜</div>
+        <img class="person-image portrait-image" src="images/people/刑天.png" alt="刑天立繪" loading="lazy" decoding="async">
         <h2>刑天</h2>
         <div class="person-title">不屈的戰神形象</div>
         <span class="tag">🔵 神話／🟣 洪荒流設定</span>
@@ -1274,7 +1270,7 @@
 
       <!-- 東皇太一 -->
       <article class="person-card" data-category="妖族" data-name="東皇太一 太一">
-        <div class="person-icon">📜</div>
+        <img class="person-image portrait-image" src="images/people/東皇太一.png" alt="東皇太一立繪" loading="lazy" decoding="async">
         <h2>東皇太一</h2>
         <div class="person-title">妖族天庭核心人物</div>
         <span class="tag">🔵 神話材料／🟣 洪荒流設定</span>
@@ -1296,7 +1292,7 @@
 
       <!-- 羲和 -->
       <article class="person-card" data-category="先天神聖" data-name="羲和">
-        <div class="person-icon">📜</div>
+        <img class="person-image portrait-image" src="images/people/羲和.png" alt="羲和立繪" loading="lazy" decoding="async">
         <h2>羲和</h2>
         <div class="person-title">日神母題相關女神</div>
         <span class="tag">🔵 傳統神話／🟣 洪荒流設定</span>
@@ -1318,7 +1314,7 @@
 
       <!-- 伏羲 -->
       <article class="person-card" data-category="先天神聖" data-name="伏羲 太昊">
-        <div class="person-icon">📜</div>
+        <img class="person-image portrait-image" src="images/people/伏羲.png" alt="伏羲立繪" loading="lazy" decoding="async">
         <h2>伏羲</h2>
         <div class="person-title">人文始祖與文化英雄</div>
         <span class="tag">🔵 傳統神話</span>
@@ -1340,7 +1336,7 @@
 
       <!-- 鯤鵬 -->
       <article class="person-card" data-category="妖族" data-name="鯤鵬">
-        <div class="person-icon">📜</div>
+        <img class="person-image portrait-image" src="images/people/鯤鵬.png" alt="鯤鵬立繪" loading="lazy" decoding="async">
         <h2>鯤鵬</h2>
         <div class="person-title">北冥巨靈與洪荒強者</div>
         <span class="tag">🔵 古典文學／🟣 洪荒流設定</span>
@@ -1362,7 +1358,7 @@
 
       <!-- 神農 -->
       <article class="person-card" data-category="人族" data-name="神農 炎帝">
-        <div class="person-icon">📜</div>
+        <img class="person-image portrait-image" src="images/people/神農.png" alt="神農立繪" loading="lazy" decoding="async">
         <h2>神農</h2>
         <div class="person-title">炎帝與農業文化英雄</div>
         <span class="tag">🔵 傳統神話／文化傳統</span>
@@ -1384,7 +1380,7 @@
 
       <!-- 軒轅黃帝 -->
       <article class="person-card" data-category="人族" data-name="軒轅黃帝 黃帝">
-        <div class="person-icon">📜</div>
+        <img class="person-image portrait-image" src="images/people/軒轅黃帝.png" alt="軒轅黃帝立繪" loading="lazy" decoding="async">
         <h2>軒轅黃帝</h2>
         <div class="person-title">上古帝王與文化英雄</div>
         <span class="tag">🔵 傳統傳說／🟠 歷史文化研究</span>
@@ -1406,7 +1402,7 @@
 
       <!-- 常羲 -->
       <article class="person-card" data-category="先天神聖" data-name="常羲">
-        <div class="person-icon">📜</div>
+        <img class="person-image portrait-image" src="images/people/常羲.png" alt="常羲立繪" loading="lazy" decoding="async">
         <h2>常羲</h2>
         <div class="person-title">月亮相關神話人物</div>
         <span class="tag">🔵 傳統神話／🟣 洪荒流設定</span>
